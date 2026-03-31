@@ -1,0 +1,15 @@
+{
+  "name": "iterm2-plugin",
+  "version": "0.0.1",
+  "description": "iTerm2 integration for Claude Code",
+  "author": {
+    "name": "Mert Buran",
+    "email": "mert.buran@datadoghq.com"
+  },
+  "keywords": [
+    "iterm2",
+    "notifications",
+    "visual"
+  ],
+  "repository": "https://github.com/DataDog/datadog-claude-plugins"
+}
